@@ -1,7 +1,7 @@
 # Digital Wallet Application
 
 ## 📌 Overview
-This is a Spring Boot-based backend application that simulates a digital wallet system. It allows users to create accounts, add money, and securely transfer funds between users.
+Spring Boot-based backend application that simulates a digital wallet system. It allows users to create accounts, add money, and securely transfer funds between users.
 
 ---
 
@@ -48,9 +48,30 @@ This is a Spring Boot-based backend application that simulates a digital wallet 
 
 ## 📈 Key Highlights
 - Implemented REST APIs for wallet operations
-- Handled edge cases and validations effectively
+- Handled edge cases such as insufficient balance, invalid users, and self-transfer
 - Achieved ~60% test coverage
 - Applied BDD approach using Cucumber for real-world scenarios
+
+---
+
+## 🔗 Sample API Endpoints
+- POST /users → Create user
+- POST /addMoney → Add money to wallet
+- POST /transfer → Transfer money between users
+
+---
+
+## ▶️ How to Run
+1. Clone the repository
+2. Open in IDE (Eclipse/IntelliJ)
+3. Run the Spring Boot application
+4. Use Postman to test APIs
+
+---
+
+## ⚠️ Usage Notice
+This project is created for learning purposes.  
+Please provide proper attribution before reuse.
 
 ---
 
